@@ -1,0 +1,5 @@
+/build/
+/vendor/
+__pycache__/
+/*.jsonl
+/*.csv

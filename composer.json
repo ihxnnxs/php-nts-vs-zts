@@ -1,0 +1,10 @@
+{
+  "require": {
+    "php": ">=8.5",
+    "symfony/http-kernel": "8.2.*",
+    "symfony/routing": "8.2.*",
+    "spiral/roadrunner-http": "^3",
+    "nyholm/psr7": "^1.8"
+  },
+  "config": {"allow-plugins": false}
+}
